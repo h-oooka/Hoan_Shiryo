@@ -2,6 +2,7 @@
 
 [功徳と高圧ガス保安.pdf](https://h-oooka.github.io/Hoan_Shiryo/功徳と高圧ガス保安.pdf)
 
+└[動画）功徳と保安（改）](https://youtu.be/Duu_ppQKR1Y)
 
 [業界の未来を拓き利益の本質を問う2.pdf](https://h-oooka.github.io/Hoan_Shiryo/業界の未来を拓き利益の本質を問う2.pdf)
 
