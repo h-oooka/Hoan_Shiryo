@@ -35,20 +35,21 @@
 [高圧ガス周知文書 多言語対応HTML 完成までの経緯と改善点.pdf](https://h-oooka.github.io/Hoan_Shiryo/高圧ガス周知文書 多言語対応HTML 完成までの経緯と改善点.pdf)
 
 ---
-[総合　保安講習会アンケート分析](Total_Lecture_Feedback_Report.pdf)
+[総合　保安講習会アンケート分析](https://h-oooka.github.io/Hoan_Shiryo/Total_Lecture_Feedback_Report.pdf)
 
-[姫路保安講習会アンケート分析](instructor_lecture_feedback_report_dense_2p.pdf)
+[姫路保安講習会アンケート分析](https://h-oooka.github.io/Hoan_Shiryo/instructor_lecture_feedback_report_dense_2p.pdf)
 
-[加古川保安講習会アンケート分析](instructor_lecture_feedback_report_kakogawa_revised_66p.pdf)
+[加古川保安講習会アンケート分析](https://h-oooka.github.io/Hoan_Shiryo/instructor_lecture_feedback_report_kakogawa_revised_66p.pdf)
 
-[明石保安講習会アンケート分析](Akashi_Lecture_Feedback_Report_77p.pdf)
+[明石保安講習会アンケート分析](https://h-oooka.github.io/Hoan_Shiryo/Akashi_Lecture_Feedback_Report_77p.pdf)
 
-[神戸保安講習会アンケート分析](Kobe_Lecture_Feedback_Report.pdf)
+[神戸保安講習会アンケート分析](https://h-oooka.github.io/Hoan_Shiryo/Kobe_Lecture_Feedback_Report.pdf)
 
-[西播保安講習会アンケート分析](Seiban_Lecture_Feedback_Report.pdf)
+[西播保安講習会アンケート分析](https://h-oooka.github.io/Hoan_Shiryo/Seiban_Lecture_Feedback_Report.pdf)
 
 
-[歌関連　保安講習会アンケート分析](Song_Evaluation_Policy_Report.pdf)
+[歌関連　保安講習会アンケート分析](https://h-oooka.github.io/Hoan_Shiryo/Song_Evaluation_Policy_Report.pdf)
+
 
 ---
 [https://h-oooka.github.io/Hoan_Shiryo/index.html]
