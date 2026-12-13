@@ -1,6 +1,18 @@
-title: サイトのタイトル
+# サイト全体の基本情報
+title: 販売店向け資料サイト
+description: サイトの簡単な説明文（ヘッダーに表示されます）
+lang: ja
+
+# Caymanテーマの適用（これが最重要）
+theme: jekyll-theme-cayman
+
+# すべてのMarkdownファイルに _layouts/default.html を自動適用する設定
 defaults:
   - scope:
       path: ""
     values:
       layout: "default"
+
+# （任意）ヘッダーの「View on GitHub」ボタンを消したい場合は false にする
+github:
+  is_project_page: false
