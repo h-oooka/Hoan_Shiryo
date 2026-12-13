@@ -1,4 +1,4 @@
-## 高圧ガス保安資料類　2026/11
+## 販売店向け高圧ガス保安資料類　2026/11
 
 ### サステナブル販売業界
 
@@ -11,6 +11,8 @@
 [功徳と高圧ガス保安（レポート）](https://h-oooka.github.io/Hoan_Shiryo/功徳と高圧ガス保安.pdf)
 
 　└[動画）功徳と保安（改）](https://youtu.be/Duu_ppQKR1Y)
+
+ [「講習の時間だ」](https://youtu.be/we1h4jF5qvw)
 
 ---
 
