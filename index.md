@@ -50,7 +50,6 @@
 
 [歌関連　保安講習会アンケート分析](https://h-oooka.github.io/Hoan_Shiryo/Song_Evaluation_Policy_Report.pdf)
 
-
 ---
 [https://h-oooka.github.io/Hoan_Shiryo/index.html]
 
