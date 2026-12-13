@@ -28,7 +28,7 @@
 
 [高圧ガス保安が難しい「前提」（改）.pdf](https://h-oooka.github.io/Hoan_Shiryo/高圧ガス保安が難しい「前提」（改）.pdf)
 
-↑そのプレゼンに作成したもの[高圧ガス保安教育の再定義.pdf](https://h-oooka.github.io/Hoan_Shiryo/高圧ガス保安教育の再定義.pdf)
+↑そのプレゼン用に作成したスライド[高圧ガス保安教育の再定義.pdf](https://h-oooka.github.io/Hoan_Shiryo/高圧ガス保安教育の再定義.pdf)
 
 ### 英文→多国言語翻訳用周知文書
 
