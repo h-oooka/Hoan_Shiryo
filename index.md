@@ -21,6 +21,7 @@ title: 販売店向け高圧ガス保安資料類　2026/11
 
  [動画）**「講習の時間だ」**](https://youtu.be/we1h4jF5qvw)
 
+
 ---
 
 ## 高圧ガス保安教育（任意）の夜明け
@@ -34,6 +35,10 @@ title: 販売店向け高圧ガス保安資料類　2026/11
 [　　├高圧ガス保安規則ガイダンス その他消費・貯蔵・移動・廃棄編](https://khks.net/kisoku/index.html)<BR>
 <span style="color:cornflowerblue;">　　┃</span><BR>
 [　　└高圧ガス保安法（規則）オーバービュー動画／保安MV](https://www.youtube.com/watch?v=LWFHwUO4v2M&list=PLCemoa5Zxj0A)<BR>
+
+
+[高圧ガス新保安心得の説明ページ](https://h-oooka.github.io/hoaniinkai/hoan_kokoroe2026.html)
+
 
 [兵庫県・オンライン保安教材のご案内.pdf](https://h-oooka.github.io/Hoan_Shiryo/兵庫県・オンライン保安教材のご案内.pdf)
 
