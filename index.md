@@ -4,9 +4,9 @@ layout: default
 title: 販売店向け高圧ガス保安資料類　2026/11
 
 ---
-## 販売店向け高圧ガス保安資料類　2026/11
+# 販売店向け高圧ガス保安資料類　2026/11
 
-### サステナブル販売業界
+## サステナブル販売業界
 
 [高圧ガス消費者保安講習会の活性化に向けた趣意書.pdf](https://h-oooka.github.io/Hoan_Shiryo/高圧ガス消費者保安講習会の活性化に向けた趣意書.pdf)
 
@@ -22,13 +22,13 @@ title: 販売店向け高圧ガス保安資料類　2026/11
 
 ---
 
-### 高圧ガス保安教育（任意）の夜明け
+## 高圧ガス保安教育（任意）の夜明け
 
 [高圧ガスの脅威と人の心の話6.pdf](https://h-oooka.github.io/Hoan_Shiryo/高圧ガスの脅威と人の心の話6.pdf)
 
 　└[プレゼン資料）高圧ガス消費者向けスライド2026 保安心得ver](https://khks.net/2026/HP_Gas_Consumer_Safety_Training_Presentation.zip)
 
-### 解説チャート
+## 解説チャート
 
 [高圧ガスの適性な保安の障害になる問題整理5.pdf](https://h-oooka.github.io/Hoan_Shiryo/高圧ガスの適性な保安の障害になる問題整理5.pdf)
 
@@ -36,11 +36,14 @@ title: 販売店向け高圧ガス保安資料類　2026/11
 
 ↑そのプレゼン用に作成したスライド[高圧ガス保安教育の再定義.pdf](https://h-oooka.github.io/Hoan_Shiryo/高圧ガス保安教育の再定義.pdf)
 
-### 英文→多国言語翻訳用周知文書
+## 英文→多国言語翻訳用周知文書
 
 [高圧ガス周知文書 多言語対応HTML 完成までの経緯と改善点.pdf](https://h-oooka.github.io/Hoan_Shiryo/高圧ガス周知文書 多言語対応HTML 完成までの経緯と改善点.pdf)
 
 ---
+
+## 兵庫県高圧ガス消費者保安講習会2026アンケート分析
+
 [総合　保安講習会アンケート分析](https://h-oooka.github.io/Hoan_Shiryo/Total_Lecture_Feedback_Report.pdf)
 
 [姫路保安講習会アンケート分析](https://h-oooka.github.io/Hoan_Shiryo/instructor_lecture_feedback_report_dense_2p.pdf)
@@ -57,6 +60,7 @@ title: 販売店向け高圧ガス保安資料類　2026/11
 [歌関連　保安講習会アンケート分析](https://h-oooka.github.io/Hoan_Shiryo/Song_Evaluation_Policy_Report.pdf)
 
 ---
+### 保安活動の歴史
 
 [履歴　漫画シリーズ](https://h-oooka.github.io/Hoan_Shiro/manga.html)
 
