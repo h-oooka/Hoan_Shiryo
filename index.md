@@ -57,5 +57,12 @@ title: 販売店向け高圧ガス保安資料類　2026/11
 [歌関連　保安講習会アンケート分析](https://h-oooka.github.io/Hoan_Shiryo/Song_Evaluation_Policy_Report.pdf)
 
 ---
+
+[履歴　漫画シリーズ](https://h-oooka.github.io/Hoan_Shiro/manga.html)
+
+[履歴　周知文書シリーズ](https://h-oooka.github.io/Hoan_Shiro/shuchibunsho.html)
+
+
+---
 [https://h-oooka.github.io/Hoan_Shiryo/index.html]
 
