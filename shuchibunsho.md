@@ -2,6 +2,7 @@
 
 ### ～2010年　二色刷り4p旧ver.
 
+---
 
 ### 2011～2015　フルカラー6p　一般則39条/液石則40条（共に第2号）対応版、旧「全溶連周知文書解説」対応　 表紙：運搬の注意で統一
 
@@ -13,7 +14,7 @@
 
 [溶断・周知文書2014　赤](https://h-oooka.github.io/shuchibunsho/old/2014_yodan_sh.pdf)
 
-
+---
 
 ### 2016～　フルカラー6p「全溶連発行・周知文書全文解説」対応　LP周知文書（燃料用）発行
 
@@ -28,6 +29,10 @@
 
 [溶断・周知文書2016　表紙：溶接火花スパッタの防災](https://h-oooka.github.io/shuchibunsho/old/2016_yodan_sh.pdf)
 
+#### 2017年の改正対応
+
+ - 容器の内容積25(元は20)リットル以下の容器のみを、合計50(元は40)リットル以下積載した場合
+
 [LP周知文書2017](https://h-oooka.github.io/shuchibunsho/old/2017_LPgas_sh.pdf)
 
 [溶断・周知文書2017](https://h-oooka.github.io/shuchibunsho/old/2017_yodan_sh.pdf)
@@ -38,8 +43,9 @@
 
 [溶断・周知文書2019](https://h-oooka.github.io/shuchibunsho/old/2019_yodan_sh.pdf)
 
-#### 2020
+#### 2020年の大きな変更
  - 機器の交換目安の追加： 調整器（7年）と安全器（3年）に加え、新たに「吹管は5年で点検・交換」という目安が明記。
+   （労働安全衛生総合研究所発行の「ガス切断･ガス溶接等の作業安全技術指針」に明記）
 
 [LP周知文書2020 移動中のバルブの緩みによる漏洩注意喚起](https://h-oooka.github.io/shuchibunsho/old/2020_LPgas_sh.pdf)
 
@@ -61,8 +67,8 @@
 
 [溶断・周知文書2024](https://h-oooka.github.io/shuchibunsho/old/2024_yodan_sh.pdf)
 
-#### 2025
- - 車両積載の厳格化： ボンベの積み方の基準が詳しくなった。
+#### 2025年の大きな変更
+ - 車両積載の厳格化： 例示基準でボンベの積み方の基準が詳しくなった。（愛知県新東名の事故を受けて）
 
 [LP周知文書2025 移動の例示基準「積み方」厳格化](https://h-oooka.github.io/shuchibunsho/old/2025_LPgas_sh.pdf)
 
