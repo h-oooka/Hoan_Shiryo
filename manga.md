@@ -7,7 +7,9 @@
 ---
 ## 【ぼくはボン兵衛くんシリーズ】
 
-全溶連の機関誌「全溶連」に2011年の1月号から掲載されている
+全溶連の機関誌「全溶連」に2011年の1月号から掲載されている高圧ガスあるある四コマ漫画
+
+[ぼくはボン兵衛くん四コマ漫画ギャラリー](https://www.khks.net/ComicGallery/Bombe4-panel.html)
 
 [ぼくはボン兵衛くん～2025（集約）A0ss](https://h-oooka.github.io/Hoan_Shiryo/まんが/ぼくボン兵衛くん～2025（集約）A0ss.pdf)
 
@@ -44,4 +46,4 @@
 
 ---
 
-[https://h-oooka.github.io/Hoan_Shiryo/manga.html]
+https://h-oooka.github.io/Hoan_Shiro/manga.html
