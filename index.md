@@ -18,7 +18,7 @@ title: 販売店向け高圧ガス保安資料類　2026/11
 
 　└[動画）功徳と保安（改）](https://youtu.be/Duu_ppQKR1Y)
 
- [「講習の時間だ」](https://youtu.be/we1h4jF5qvw)
+ [動画）**「講習の時間だ」**](https://youtu.be/we1h4jF5qvw)
 
 ---
 
