@@ -1,8 +1,12 @@
 # 歴代カラー周知文書(2011～)
 
-[溶断・周知文書2011](https://h-oooka.github.io/shuchibunsho/old/2011_yodan_sh.pdf)
+～2010年　二色刷り4p旧ver.
 
-[溶断・周知文書2012](https://h-oooka.github.io/shuchibunsho/old/2012_yodan_sh.png)
+2011～　フルカラー6p　一般則39条/液石則40条（共に第2号）対応版、旧「全溶連周知文書解説」対応
+
+[溶断・周知文書2011 表紙：運搬の注意　紫](https://h-oooka.github.io/shuchibunsho/old/2011_yodan_sh.pdf)
+
+[溶断・周知文書2012 表紙：運搬の注意　黄](https://h-oooka.github.io/shuchibunsho/old/2012_yodan_sh.png)
 
 [溶断・周知文書2013](https://h-oooka.github.io/shuchibunsho/old/2013_yodan_sh.pdf)
 
@@ -10,11 +14,9 @@
 
 [LP周知文書2016](https://h-oooka.github.io/shuchibunsho/old/2016_LPgas_sh.pdf)
 
-[溶断・周知文書2016](https://h-oooka.github.io/shuchibunsho/old/2016_yodan_sh (2).pdf)
-
 [溶断・周知文書2016](https://h-oooka.github.io/shuchibunsho/old/2016_yodan_sh.pdf)
 
-[溶断・周知文書2017](https://h-oooka.github.io/shuchibunsho/old/2017_LPgas_sh.pdf)
+[LP周知文書2017](https://h-oooka.github.io/shuchibunsho/old/2017_LPgas_sh.pdf)
 
 [溶断・周知文書2017](https://h-oooka.github.io/shuchibunsho/old/2017_yodan_sh.pdf)
 
