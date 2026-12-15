@@ -44,4 +44,4 @@
 
 ---
 
-[https://h-oooka.github.io/Hoan_Shiro/manga.html]
+[https://h-oooka.github.io/Hoan_Shiryo/manga.html]
