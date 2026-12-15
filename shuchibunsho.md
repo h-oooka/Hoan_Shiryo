@@ -51,6 +51,8 @@
 
 [溶断・周知文書2020 安全器/調整器のオーバーホール期間](https://h-oooka.github.io/shuchibunsho/old/2020_yodan_sh.pdf)
 
+》表紙をコミPo!から手書きへ
+
 [LP周知文書2021](https://h-oooka.github.io/shuchibunsho/old/2021_LPgas_sh.pdf)
 
 [溶断・周知文書2021](https://h-oooka.github.io/shuchibunsho/old/2021_yodan_sh.pdf)
@@ -59,16 +61,20 @@
 
 [溶断・周知文書2022](https://h-oooka.github.io/shuchibunsho/old/2022_yodan_sh.pdf)
 
+》画像を手書きから3D/Vroid画像へ
+
 [LP周知文書2023](https://h-oooka.github.io/shuchibunsho/old/2023_LPgas_sh.pdf)
 
 [溶断・周知文書2023](https://h-oooka.github.io/shuchibunsho/old/2023_yodan_sh.pdf)
+
+》3D/Vroid画像をAI処理
 
 [LP周知文書2024](https://h-oooka.github.io/shuchibunsho/old/2024_LPgas_sh.pdf)
 
 [溶断・周知文書2024](https://h-oooka.github.io/shuchibunsho/old/2024_yodan_sh.pdf)
 
 #### 2025年の大きな変更
- - 車両積載の厳格化： 例示基準でボンベの積み方の基準が詳しくなった。（愛知県新東名の事故を受けて）
+ - 車両積載の厳格化： 例示基準でボンベの積み方の基準が詳しくなった。（愛知県新東名の事故を受けて）　表紙画像も3D車両へ
 
 [LP周知文書2025 移動の例示基準「積み方」厳格化](https://h-oooka.github.io/shuchibunsho/old/2025_LPgas_sh.pdf)
 
