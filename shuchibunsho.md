@@ -28,6 +28,10 @@
 
 [溶断・周知文書2020](https://h-oooka.github.io/shuchibunsho/old/2020_yodan_sh.pdf)
 
+---
+
+[https://h-oooka.github.io/Hoan_Shiryo/shuchibunsho.html]
+
 [LP周知文書2021](https://h-oooka.github.io/shuchibunsho/old/2021_LPgas_sh.pdf)
 
 [溶断・周知文書2021](https://h-oooka.github.io/shuchibunsho/old/2021_yodan_sh.pdf)
