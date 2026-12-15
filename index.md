@@ -6,6 +6,7 @@ title: 販売店向け高圧ガス保安資料類　2026/11
 ---
 # 販売店向け高圧ガス保安資料類　2026/11
 
+
 ## サステナブル販売業界
 
 [高圧ガス消費者保安講習会の活性化に向けた趣意書.pdf](https://h-oooka.github.io/Hoan_Shiryo/高圧ガス消費者保安講習会の活性化に向けた趣意書.pdf)
@@ -27,6 +28,15 @@ title: 販売店向け高圧ガス保安資料類　2026/11
 [高圧ガスの脅威と人の心の話6.pdf](https://h-oooka.github.io/Hoan_Shiryo/高圧ガスの脅威と人の心の話6.pdf)
 
 　└[プレゼン資料）高圧ガス消費者向けスライド2026 保安心得ver](https://khks.net/2026/HP_Gas_Consumer_Safety_Training_Presentation.zip)
+
+### [一般高圧ガス保安資料一覧](https://khks.net/INDEX/)<BR>
+<span style="color:cornflowerblue;">　　┃</span><BR>
+[　　├高圧ガス保安規則ガイダンス その他消費・貯蔵・移動・廃棄編](https://khks.net/kisoku/index.html)<BR>
+<span style="color:cornflowerblue;">　　┃</span><BR>
+[　　└高圧ガス保安法（規則）オーバービュー動画／保安MV](https://www.youtube.com/watch?v=LWFHwUO4v2M&list=PLCemoa5Zxj0A)<BR>
+
+[兵庫県・オンライン保安教材のご案内.pdf](https://h-oooka.github.io/Hoan_Shiryo/兵庫県・オンライン保安教材のご案内.pdf)
+
 
 ## 解説チャート
 
@@ -60,13 +70,16 @@ title: 販売店向け高圧ガス保安資料類　2026/11
 [歌関連　保安講習会アンケート分析](https://h-oooka.github.io/Hoan_Shiryo/Song_Evaluation_Policy_Report.pdf)
 
 ---
-### 保安活動の歴史
+
+## 保安活動の歴史
 
 [履歴　漫画シリーズ](https://h-oooka.github.io/Hoan_Shiro/manga.html)
 
 [履歴　周知文書シリーズ](https://h-oooka.github.io/Hoan_Shiro/shuchibunsho.html)
 
 
+
 ---
+
 [https://h-oooka.github.io/Hoan_Shiryo/index.html]
 
