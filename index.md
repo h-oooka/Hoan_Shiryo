@@ -31,9 +31,9 @@ title: 販売店向け高圧ガス保安資料類　2026/11
 　└[プレゼン資料）高圧ガス消費者向けスライド2026 保安心得ver](https://khks.net/2026/HP_Gas_Consumer_Safety_Training_Presentation.zip)
 
 ### [一般高圧ガス保安資料一覧](https://khks.net/INDEX/)<BR>
-<span style="color:cornflowerblue;">　　┃</span><BR>
+<span style="color:cornflowerblue;">　　│</span><BR>
 [　　├高圧ガス保安規則ガイダンス その他消費・貯蔵・移動・廃棄編](https://khks.net/kisoku/index.html)<BR>
-<span style="color:cornflowerblue;">　　┃</span><BR>
+<span style="color:cornflowerblue;">　　│</span><BR>
 [　　└高圧ガス保安法（規則）オーバービュー動画／保安MV](https://www.youtube.com/watch?v=LWFHwUO4v2M&list=PLCemoa5Zxj0A)<BR>
 
 
