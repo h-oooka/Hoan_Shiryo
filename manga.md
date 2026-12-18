@@ -27,10 +27,12 @@
 [とあるガス屋の営業担当](https://h-oooka.github.io/Hoan_Shiryo/まんが/とあるガス屋の営業担当.pdf)
 
   ➡動画　[とあるガス屋の営業担当](https://youtu.be/r6imzswGyeY?si=NQggfgJCrah4_BJH)
+  
   ➡小説　[とある酸素屋の営業担当](https://drive.google.com/file/d/1aRZ7psf8yHdMEb_tTLUp-w9N2C_45VOL/view?usp=drive_link)
   ➡[小説投稿サイトヱブリスタ](https://estar.jp/novels/25364354#no_transition)
 
 　その他の動画
+ 
 　　動画　[とある空き地の人身事故（カジュアルティ）](https://youtu.be/i8PWydiSx34?si=N13Z2nSwHlSE98i8)
 
 　　動画　 [盗まれたボンベ　第二話「放置された窒素！」](https://youtu.be/qChJuRsCmX4?si=PtsB5jst_wrWO1BI)
