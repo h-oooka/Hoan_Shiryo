@@ -28,7 +28,9 @@ title: 販売店向け高圧ガス保安資料類　2026/11
 
 動画）[保安心得の紹介プレゼン](https://youtu.be/oTgGEi_ExXk)
 
-　└[資料）[高圧ガス保安講習に対するアプローチ](https://drive.google.com/file/d/1lmReYUATJpVy3Anvyr-YnZLfskHkrg-J/view?usp=drive_link&utm_source=chatgpt.com)
+　└[資料1）[高圧ガス保安講習に対するアプローチ](https://drive.google.com/file/d/1lmReYUATJpVy3Anvyr-YnZLfskHkrg-J/view?usp=drive_link)
+ 
+　└[資料2）[高圧ガス消費者保安講習会のあり方についての考察](https://drive.google.com/file/d/1b9Ia1ean7kAM96ntyK4l3I_SPmHK_yiA/view?usp=drive_link)
 
 
 [高圧ガスの脅威と人の心の話6.pdf](https://h-oooka.github.io/Hoan_Shiryo/高圧ガスの脅威と人の心の話6.pdf)
