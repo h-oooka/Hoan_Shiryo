@@ -35,6 +35,8 @@ title: 販売店向け高圧ガス保安資料類　2026/11
 
 　└[プレゼン資料）高圧ガス消費者向けスライド2026 保安心得ver](https://khks.net/2026/HP_Gas_Consumer_Safety_Training_Presentation.zip)
 
+---
+
 ### [一般高圧ガス保安資料一覧](https://khks.net/INDEX/)<BR>
 
 [　　├高圧ガス保安規則ガイダンス その他消費・貯蔵・移動・廃棄編](https://khks.net/kisoku/index.html)<BR>
@@ -47,6 +49,7 @@ title: 販売店向け高圧ガス保安資料類　2026/11
 
 [兵庫県・オンライン保安教材のご案内.pdf](https://h-oooka.github.io/Hoan_Shiryo/兵庫県・オンライン保安教材のご案内.pdf)
 
+---
 
 ## 解説チャート
 
@@ -55,6 +58,8 @@ title: 販売店向け高圧ガス保安資料類　2026/11
 [高圧ガス保安が難しい「前提」（改）.pdf](https://h-oooka.github.io/Hoan_Shiryo/高圧ガス保安が難しい「前提」（改）.pdf)
 
 ↑そのプレゼン用に作成したスライド[高圧ガス保安教育の再定義.pdf](https://h-oooka.github.io/Hoan_Shiryo/高圧ガス保安教育の再定義.pdf)
+
+---
 
 ## 英文→多国言語翻訳用周知文書
 
@@ -81,7 +86,7 @@ title: 販売店向け高圧ガス保安資料類　2026/11
 
 ---
 
-## 保安活動の歴史
+## 保安活動の歴史（工事中）
 
 [履歴　漫画シリーズ](https://h-oooka.github.io/Hoan_Shiryo/manga.html)
 
