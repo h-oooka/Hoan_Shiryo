@@ -2,6 +2,7 @@
 
 layout: default
 title: 販売店向け高圧ガス保安資料類　2026/11
+description: 持続可能な高圧ガス販売業界と、これからの保安教育
 
 ---
 
