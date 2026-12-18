@@ -187,7 +187,7 @@ title: 販売店向け高圧ガス保安資料類　2026/11
 
 ---
 
-### ◆
+#### ◆◆
 
-- [高圧ガス販売店向け保安関連資料](https://khks.net/gyokai/)
-- [本資料集の公開ページ](https://h-oooka.github.io/Hoan_Shiryo/index.html)
+- [https://khks.net/gyokai/]
+- [https://h-oooka.github.io/Hoan_Shiryo/index.html]
