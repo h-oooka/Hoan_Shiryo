@@ -180,11 +180,20 @@ description: 持続可能な高圧ガス販売業界と、これからの保安�
 **教材開発・情報発信・保安啓発活動の変遷**
 
 講習テキスト、周知文書、取扱説明書、漫画、イラスト、動画など、時代ごとの技術や表現手法を活用しながら、高圧ガス保安情報をより分かりやすく伝える試みを続けてきました。
-
 今後の教材開発や保安活動の参考となるよう、これまでの制作物とその変遷を整理しています。
 
 - **[履歴　漫画シリーズ](https://h-oooka.github.io/Hoan_Shiryo/manga.html)**
 - **[履歴　周知文書シリーズ](https://gassource.jp/SafetyMaterials/ShuchiBunsho_GAL.html)**
+- **[履歴　容器指針](https://gassource.jp/SafetyMaterials/cylinder-guidelines.html)**
+- **[履歴　全溶連 講習会テキスト](https://gassource.jp/SafetyMaterials/zenyoren-textbooks.html)**
+- **[履歴　兵庫県講習 サブテキスト](https://gassource.jp/SafetyMaterials/hyogo-supplements.html)**
+- **[履歴　高圧ガスの保安心得](https://gassource.jp/SafetyMaterials/safety-handbooks.html)**
+- **[履歴　兵庫県講習会ちらし](https://gassource.jp/SafetyMaterials/hyogo-flyers.html)**
+- **[履歴　講演・講習のプレゼン資料](https://gassource.jp/SafetyMaterials/presentations.html)**
+- **[履歴　保安のイロハ・講習レジメ](https://gassource.jp/SafetyMaterials/dealer-handouts.html)**
+- **[履歴　Safety Report](https://gassource.jp/SafetyMaterials/safety-report.html)**
+- **[履歴　事故事例と分析資料](https://gassource.jp/SafetyMaterials/incident-studies.html)**
+- **[履歴　全溶連大会の制作資料](https://gassource.jp/SafetyMaterials/zenyoren-conventions.html)**
 
 ---
 
