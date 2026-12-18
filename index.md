@@ -80,11 +80,11 @@ title: 販売店向け高圧ガス保安資料類　2026/11
 
 [履歴　漫画シリーズ](https://h-oooka.github.io/Hoan_Shiryo/manga.html)
 
-[履歴　周知文書シリーズ](https://h-oooka.github.io/Hoan_Shiryo/shuchibunsho.html)
+[履歴　周知文書シリーズ](https://gassource.jp/SafetyMaterials/ShuchiBunsho_GAL.html)
 
 
 
 ---
+https://h-oooka.github.io/Hoan_Shiryo/index.html
 
-[https://h-oooka.github.io/Hoan_Shiryo/index.html]
-
+https://khks.net/gyokai/
